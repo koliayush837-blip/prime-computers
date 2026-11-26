@@ -1,0 +1,272 @@
+{
+  "passed": [
+    "23 public pages, 10 detail routes, 4 categories, metadata, sitemap, robots and 404",
+    "Mega menu and category navigation",
+    "Instant model/processor search, empty suggestions, clearing and full results",
+    "All catalogue facets, combined filters, price bounds, category count, three sort modes and load more",
+    "Brand discovery with no inventory has a relevant enquiry state",
+    "Product specifications, gallery views, keyboard lightbox, zoom, contextual chat, persistent wishlist and recently viewed",
+    "Form prefill, required fields, failed-submission feedback, genuine PostgreSQL write and matching reference",
+    "FAQ expansion, six service enquiries and illustrative workspace gallery",
+    "Mobile menu, touch filter drawer and applied result count",
+    "56 responsive page checks at all seven requested widths",
+    "No unexpected browser console errors or uncaught page errors"
+  ],
+  "routes": [
+    "/",
+    "/products",
+    "/categories/refurbished-laptops",
+    "/categories/new-laptops",
+    "/categories/desktop-computers",
+    "/categories/computer-accessories",
+    "/products/dell-latitude-5420",
+    "/products/hp-elitebook-840-g5",
+    "/products/lenovo-thinkpad-t480",
+    "/products/asus-vivobook-15",
+    "/products/hp-probook-440-g8",
+    "/products/acer-aspire-5",
+    "/products/dell-latitude-5490",
+    "/products/dell-optiplex-7080",
+    "/products/lenovo-thinkpad-t14",
+    "/products/logitech-mk270",
+    "/services",
+    "/about",
+    "/contact",
+    "/faq",
+    "/privacy",
+    "/terms",
+    "/wishlist"
+  ],
+  "responsive": [
+    {
+      "width": 360,
+      "path": "/"
+    },
+    {
+      "width": 360,
+      "path": "/products"
+    },
+    {
+      "width": 360,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 360,
+      "path": "/contact"
+    },
+    {
+      "width": 360,
+      "path": "/about"
+    },
+    {
+      "width": 360,
+      "path": "/services"
+    },
+    {
+      "width": 360,
+      "path": "/faq"
+    },
+    {
+      "width": 360,
+      "path": "/privacy"
+    },
+    {
+      "width": 390,
+      "path": "/"
+    },
+    {
+      "width": 390,
+      "path": "/products"
+    },
+    {
+      "width": 390,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 390,
+      "path": "/contact"
+    },
+    {
+      "width": 390,
+      "path": "/about"
+    },
+    {
+      "width": 390,
+      "path": "/services"
+    },
+    {
+      "width": 390,
+      "path": "/faq"
+    },
+    {
+      "width": 390,
+      "path": "/privacy"
+    },
+    {
+      "width": 430,
+      "path": "/"
+    },
+    {
+      "width": 430,
+      "path": "/products"
+    },
+    {
+      "width": 430,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 430,
+      "path": "/contact"
+    },
+    {
+      "width": 430,
+      "path": "/about"
+    },
+    {
+      "width": 430,
+      "path": "/services"
+    },
+    {
+      "width": 430,
+      "path": "/faq"
+    },
+    {
+      "width": 430,
+      "path": "/privacy"
+    },
+    {
+      "width": 768,
+      "path": "/"
+    },
+    {
+      "width": 768,
+      "path": "/products"
+    },
+    {
+      "width": 768,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 768,
+      "path": "/contact"
+    },
+    {
+      "width": 768,
+      "path": "/about"
+    },
+    {
+      "width": 768,
+      "path": "/services"
+    },
+    {
+      "width": 768,
+      "path": "/faq"
+    },
+    {
+      "width": 768,
+      "path": "/privacy"
+    },
+    {
+      "width": 1024,
+      "path": "/"
+    },
+    {
+      "width": 1024,
+      "path": "/products"
+    },
+    {
+      "width": 1024,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 1024,
+      "path": "/contact"
+    },
+    {
+      "width": 1024,
+      "path": "/about"
+    },
+    {
+      "width": 1024,
+      "path": "/services"
+    },
+    {
+      "width": 1024,
+      "path": "/faq"
+    },
+    {
+      "width": 1024,
+      "path": "/privacy"
+    },
+    {
+      "width": 1440,
+      "path": "/"
+    },
+    {
+      "width": 1440,
+      "path": "/products"
+    },
+    {
+      "width": 1440,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 1440,
+      "path": "/contact"
+    },
+    {
+      "width": 1440,
+      "path": "/about"
+    },
+    {
+      "width": 1440,
+      "path": "/services"
+    },
+    {
+      "width": 1440,
+      "path": "/faq"
+    },
+    {
+      "width": 1440,
+      "path": "/privacy"
+    },
+    {
+      "width": 1920,
+      "path": "/"
+    },
+    {
+      "width": 1920,
+      "path": "/products"
+    },
+    {
+      "width": 1920,
+      "path": "/products/dell-latitude-5420"
+    },
+    {
+      "width": 1920,
+      "path": "/contact"
+    },
+    {
+      "width": 1920,
+      "path": "/about"
+    },
+    {
+      "width": 1920,
+      "path": "/services"
+    },
+    {
+      "width": 1920,
+      "path": "/faq"
+    },
+    {
+      "width": 1920,
+      "path": "/privacy"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "started": "2026-11-26T10:01:09.284Z",
+  "result": "passed",
+  "testEnquiryRemoved": true,
+  "finished": "2026-11-26T10:01:56.736Z"
+}
