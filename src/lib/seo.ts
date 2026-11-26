@@ -1,5 +1,12 @@
 import { headers } from "next/headers";
 import type { Metadata } from "next";
+export function staticOrigin() {
+  if (process.env.SITE_URL) return new URL(process.env.SITE_URL).origin;
+  if (process.env.VERCEL_PROJECT_PRODUCTION_URL)
+    return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  return "http://localhost:3000";
+}
 export async function siteOrigin() {
   if (process.env.SITE_URL) return new URL(process.env.SITE_URL).origin;
   const h = await headers();

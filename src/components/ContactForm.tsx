@@ -1,5 +1,6 @@
 "use client";
 import { useState, type FormEvent } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import {
   Send,
@@ -17,6 +18,9 @@ export default function ContactForm({
 }: {
   initialProduct?: string;
 }) {
+  const searchParams = useSearchParams();
+  const prefilledProduct =
+    initialProduct || (searchParams.get("product") || "").slice(0, 160);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -180,9 +184,10 @@ export default function ContactForm({
         <label className="form-field">
           Interested product <span className="optional">(optional)</span>
           <input
+            key={prefilledProduct}
             name="product"
             list="product-options"
-            defaultValue={initialProduct}
+            defaultValue={prefilledProduct}
             placeholder="Choose or enter a model"
             maxLength={160}
           />

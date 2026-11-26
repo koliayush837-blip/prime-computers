@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import { Footer, WhatsAppIcon } from "@/components/Shared";
 import { StoreProvider } from "@/components/StoreProvider";
 import { store, whatsappUrl } from "@/data/store";
-import { siteOrigin } from "@/lib/seo";
+import { staticOrigin } from "@/lib/seo";
 import "./globals.css";
 import "./store-pages.css";
 export const viewport: Viewport = {
@@ -12,9 +12,9 @@ export const viewport: Viewport = {
   initialScale: 1,
   themeColor: "#102a43",
 };
-export async function generateMetadata(): Promise<Metadata> {
+export function generateMetadata(): Metadata {
   return {
-    metadataBase: new URL(await siteOrigin()),
+    metadataBase: new URL(staticOrigin()),
     title: {
       default: "Yogesh Computers | Smart Tech. Trusted Service. — Kharadi, Pune",
       template: "%s | Yogesh Computers",
@@ -30,12 +30,12 @@ export async function generateMetadata(): Promise<Metadata> {
     twitter: { card: "summary_large_image" },
   };
 }
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: {
   children: ReactNode;
 }) {
-  const origin = await siteOrigin();
+  const origin = staticOrigin();
   const business = {
     "@context": "https://schema.org",
     "@type": "ComputerStore",

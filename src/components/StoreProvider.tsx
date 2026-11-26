@@ -110,9 +110,14 @@ export function StoreProvider({
     if (timer.current) clearTimeout(timer.current);
     timer.current = setTimeout(() => setNotice(""), 2800);
   };
+  const clientOrigin = useSyncExternalStore(
+    subscribeToLocal,
+    () => window.location.origin,
+    () => origin,
+  );
   return (
-    <StoreContext.Provider value={{ saved, ready, toggle, origin }}>
-      <MotionConfig reducedMotion="user" transition={{ duration: 0.25 }}>
+    <StoreContext.Provider value={{ saved, ready, toggle, origin: clientOrigin }}>
+      <MotionConfig reducedMotion="user" transition={{ duration: 0.15 }}>
         {children}
       </MotionConfig>
       <div className={`toast ${notice ? "show" : ""}`} role="status">
@@ -142,10 +147,10 @@ export function Reveal({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 1, y: reduce ? 0 : 9 }}
+      initial={{ opacity: 1, y: reduce ? 0 : 4 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.06 }}
-      transition={{ duration: reduce ? 0 : 0.4, delay }}
+      viewport={{ once: true, amount: 0.04 }}
+      transition={{ duration: reduce ? 0 : 0.16, delay: Math.min(delay, 0.06) }}
     >
       {children}
     </motion.div>

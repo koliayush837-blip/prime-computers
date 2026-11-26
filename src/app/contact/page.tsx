@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { MapPin, Phone, Clock3, ArrowUpRight, Star } from "lucide-react";
 import { PageHeading, WhatsAppIcon, GoogleMark } from "@/components/Shared";
 import ContactForm from "@/components/ContactForm";
@@ -8,14 +9,7 @@ export const metadata = pageMeta(
   "Visit Yogesh Computers at Shop 119, Global Business Hub, Kharadi, Pune. Call 091194 44666, chat on WhatsApp or leave a product enquiry.",
   "/contact",
 );
-export default async function ContactPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ product?: string | string[] }>;
-}) {
-  const params = await searchParams;
-  const product =
-    typeof params.product === "string" ? params.product.slice(0, 160) : "";
+export default function ContactPage() {
   return (
     <>
       <PageHeading
@@ -104,7 +98,9 @@ export default async function ContactPage({
             </div>
           </div>
           <div className="form-panel">
-            <ContactForm initialProduct={product} />
+            <Suspense>
+              <ContactForm />
+            </Suspense>
           </div>
         </div>
       </section>

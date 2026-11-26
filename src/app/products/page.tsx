@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Catalogue from "@/components/Catalogue";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
@@ -6,5 +7,9 @@ export const metadata = pageMeta(
   "/products",
 );
 export default function ProductsPage() {
-  return <Catalogue />;
+  return (
+    <Suspense>
+      <Catalogue />
+    </Suspense>
+  );
 }

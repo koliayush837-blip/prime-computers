@@ -17,7 +17,8 @@ export function StoreImage(props: ImageProps) {
     <Image
       {...props}
       alt={props.alt}
-      unoptimized={hero || props.unoptimized}
+      unoptimized
+      decoding="async"
       sizes={sizes}
       loading={hero ? "eager" : props.loading || "lazy"}
     />

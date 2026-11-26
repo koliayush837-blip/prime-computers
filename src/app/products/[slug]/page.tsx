@@ -3,6 +3,9 @@ import { products, productName } from "@/data/products";
 import { pageMeta } from "@/lib/seo";
 import ProductDetail from "@/components/ProductDetail";
 type Props = { params: Promise<{ slug: string }> };
+export function generateStaticParams() {
+  return products.map((p) => ({ slug: p.slug }));
+}
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const product = products.find((v) => v.slug === slug);

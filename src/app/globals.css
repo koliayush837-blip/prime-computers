@@ -244,7 +244,7 @@ p {
   top: 10px;
 }
 .page-enter {
-  animation: page-in 0.28s ease-out;
+  animation: page-in 0.12s ease-out;
 }
 .utility-bar {
   background: #102b47;
