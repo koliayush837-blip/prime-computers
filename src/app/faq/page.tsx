@@ -5,7 +5,7 @@ import { whatsappUrl } from "@/data/store";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "Frequently Asked Questions",
-  "Answers about refurbished laptops, sample configurations, product enquiries, and visiting Yogesh Computers in Kharadi, Pune.",
+  "Answers about refurbished laptops, sample configurations, product enquiries, and visiting Prime Computers in Kharadi, Pune.",
   "/faq",
 );
 export default function FAQPage() {

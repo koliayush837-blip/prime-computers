@@ -32,7 +32,7 @@ import { Reveal } from "@/components/StoreProvider";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "Laptops, Desktops & Accessories in Kharadi, Pune",
-  "Discover Yogesh Computers in Kharadi, Pune — Smart Tech. Trusted Service. Explore new and refurbished laptops, desktop computers and accessories, then enquire directly with the store.",
+  "Discover Prime Computers in Kharadi, Pune. Explore new and refurbished laptops, desktop computers and accessories, then enquire directly with the store.",
   "/",
 );
 const highlights = [
@@ -225,7 +225,7 @@ export default function Home() {
         <div className="container">
           <SectionTitle
             eyebrow="YOUR NEIGHBOURHOOD TECH STORE"
-            title="Why Yogesh Computers?"
+            title="Why Prime Computers?"
           />
           <div className="why-grid">
             {[

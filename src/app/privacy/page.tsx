@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { store } from "@/data/store";
 export const metadata = pageMeta(
   "Privacy Policy",
-  "How this Yogesh Computers demonstration website handles enquiry information, on-device preferences and third-party links.",
+  "How this Prime Computers demonstration website handles enquiry information, on-device preferences and third-party links.",
   "/privacy",
 );
 export default function PrivacyPage() {
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
         },
         {
           title: "Contact for privacy questions",
-          text: `For a question about an enquiry, call ${store.phone} or visit Yogesh Computers at ${store.address} Confirm the store’s current privacy and retention arrangements directly before sharing additional information.`,
+          text: `For a question about an enquiry, call ${store.phone} or visit Prime Computers at ${store.address} Confirm the store’s current privacy and retention arrangements directly before sharing additional information.`,
         },
       ]}
     />

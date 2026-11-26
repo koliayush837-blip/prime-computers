@@ -309,7 +309,7 @@ export default function Catalogue({
     </div>
   );
   const title = cat?.name || "Explore Our Products";
-  const stockMessage = `Hello Yogesh Computers, I would like to enquire about current ${cat?.name.toLowerCase() || "product"} options${q ? ` matching ${q}` : ""}${brand ? ` from ${brand}` : ""}. Please share availability and pricing.`;
+  const stockMessage = `Hello Prime Computers, I would like to enquire about current ${cat?.name.toLowerCase() || "product"} options${q ? ` matching ${q}` : ""}${brand ? ` from ${brand}` : ""}. Please share availability and pricing.`;
   return (
     <>
       <section
@@ -329,7 +329,7 @@ export default function Catalogue({
           <div className="catalogue-heading-inner">
             <div>
               <Eyebrow>
-                {cat ? "THE CATEGORY COLLECTION" : "THE YOGESH CATALOGUE"}
+                {cat ? "THE CATEGORY COLLECTION" : "THE PRIME CATALOGUE"}
               </Eyebrow>
               <h1>{title}</h1>
               <p>

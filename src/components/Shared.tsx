@@ -50,18 +50,52 @@ export function WhatsAppIcon({
 }
 export function Logo() {
   return (
-    <Link className="brand" href="/" aria-label="Yogesh Computers home">
-      <img
+    <Link className="brand" href="/" aria-label="Prime Computers home">
+      <svg
         className="brand-mark"
-        src="/images/yogesh-logo-mark.webp"
-        width="46"
-        height="46"
-        alt="Yogesh Computers YC logo"
-      />
+        width="50"
+        height="37"
+        viewBox="0 0 100 74"
+        fill="none"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient
+            id="prime-logo-grad"
+            x1="0"
+            y1="6"
+            x2="0"
+            y2="68"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop offset="0%" stopColor="#2AB8DA" />
+            <stop offset="52%" stopColor="#4582B6" />
+            <stop offset="100%" stopColor="#573386" />
+          </linearGradient>
+        </defs>
+        <path
+          fill="url(#prime-logo-grad)"
+          fillRule="evenodd"
+          d="M16 6h68a6 6 0 0 1 6 6v46H10V12a6 6 0 0 1 6-6Zm0 6v40h68V12H16Z"
+        />
+        <path
+          fill="#573386"
+          d="M4 57h92a2 2 0 0 1 2 2v2a7 7 0 0 1-7 7H9a7 7 0 0 1-7-7v-2a2 2 0 0 1 2-2Z"
+        />
+        <circle cx="18" cy="62.5" r="2.2" fill="#fff" />
+        <circle cx="26" cy="62.5" r="2.2" fill="#fff" />
+        <path
+          fill="url(#prime-logo-grad)"
+          d="M36 18h17c6.8 0 11.2 4.3 11.2 10.6 0 5.3-3.1 9.3-8 10.4v-6.1c1.3-.8 2-2.2 2-4.3 0-2.8-1.8-4.6-5.2-4.6H42v26h-6V18Z"
+        />
+        <path
+          fill="url(#prime-logo-grad)"
+          d="M45.5 27.5h6V44H64v6H45.5V27.5Z"
+        />
+      </svg>
       <span className="brand-words">
-        <strong>YOGESH</strong>
+        <strong>PRIME</strong>
         <span>COMPUTERS</span>
-        <small className="brand-tagline">Smart Tech. Trusted Service.</small>
       </span>
     </Link>
   );
@@ -297,7 +331,7 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>
-            © {new Date().getFullYear()} Yogesh Computers. All rights reserved.
+            © {new Date().getFullYear()} Prime Computers. All rights reserved.
           </span>
           <div>
             <Link href="/privacy">Privacy Policy</Link>

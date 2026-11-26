@@ -19,7 +19,7 @@ import { store, whatsappUrl } from "@/data/store";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "About Us",
-  "Meet Yogesh Computers, your local computer and electronics store at Global Business Hub in Kharadi, Pune. Smart Tech. Trusted Service.",
+  "Meet Prime Computers, your local computer and electronics store at Global Business Hub in Kharadi, Pune. Explore our product categories and get in touch.",
   "/about",
   "/images/workspace.webp",
 );
@@ -31,14 +31,14 @@ export default function AboutPage() {
           <Breadcrumbs items={[{ label: "About Us" }]} />
           <div className="about-grid">
             <div>
-              <Eyebrow>ABOUT YOGESH COMPUTERS</Eyebrow>
+              <Eyebrow>ABOUT PRIME COMPUTERS</Eyebrow>
               <h1>
-                Smart Tech.
+                Your local
                 <br />
-                Trusted Service.
+                computer store.
               </h1>
               <p>
-                Yogesh Computers is a computer and electronics store in Kharadi,
+                Prime Computers is a computer and electronics store in Kharadi,
                 Pune. We bring together laptops, desktop computers, accessories
                 and computer-related enquiries.
               </p>
@@ -72,7 +72,7 @@ export default function AboutPage() {
         <div className="container about-bottom">
           <div>
             <Eyebrow>FIND US IN KHARADI</Eyebrow>
-            <h2>Visit Yogesh Computers</h2>
+            <h2>Visit Prime Computers</h2>
             <p>{store.address}</p>
             <a
               href={store.maps}

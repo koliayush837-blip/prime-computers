@@ -13,7 +13,7 @@ export default function TermsPage() {
       sections={[
         {
           title: "About this website",
-          text: "This is a client demonstration for Yogesh Computers in Kharadi, Pune. It is an enquiry-led catalogue, not an online checkout. Browsing, saving a product or submitting an enquiry does not create an order, process a payment or reserve an item.",
+          text: "This is a client demonstration for Prime Computers in Kharadi, Pune. It is an enquiry-led catalogue, not an online checkout. Browsing, saving a product or submitting an enquiry does not create an order, process a payment or reserve an item.",
         },
         {
           title: "Sample products and images",

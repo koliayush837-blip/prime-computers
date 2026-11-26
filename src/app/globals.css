@@ -309,11 +309,8 @@ p {
   line-height: 1;
 }
 .brand-mark {
-  width: 46px;
-  height: 46px;
-  border-radius: 10px;
-  object-fit: cover;
-  box-shadow: 0 3px 8px rgba(16, 42, 67, 0.16);
+  width: 50px;
+  height: 37px;
 }
 .brand-words {
   display: flex;
@@ -322,25 +319,17 @@ p {
   color: #132b46;
 }
 .brand-words strong {
-  font-size: 26px;
-  letter-spacing: 0.03em;
+  font-size: 30px;
+  letter-spacing: 0.035em;
   font-weight: 800;
-  line-height: 0.96;
+  line-height: 0.98;
 }
 .brand-words > span {
   font-size: 9px;
-  letter-spacing: 0.25em;
+  letter-spacing: 0.29em;
   font-weight: 750;
-  margin-top: 3px;
-  padding-left: 2px;
-}
-.brand-tagline {
-  font-size: 7.5px;
-  letter-spacing: 0.04em;
-  font-weight: 600;
-  color: var(--blue);
-  margin-top: 3px;
-  white-space: nowrap;
+  margin-top: 5px;
+  padding-left: 3px;
 }
 .desktop-nav {
   display: flex;

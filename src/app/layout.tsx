@@ -16,14 +16,14 @@ export function generateMetadata(): Metadata {
   return {
     metadataBase: new URL(staticOrigin()),
     title: {
-      default: "Yogesh Computers | Smart Tech. Trusted Service. — Kharadi, Pune",
-      template: "%s | Yogesh Computers",
+      default: "Prime Computers | Your Computer Store in Kharadi, Pune",
+      template: "%s | Prime Computers",
     },
     description: store.description,
-    applicationName: "Yogesh Computers",
-    icons: { icon: "/brand-icon.png" },
+    applicationName: "Prime Computers",
+    icons: { icon: "/brand-icon.svg" },
     openGraph: {
-      siteName: "Yogesh Computers",
+      siteName: "Prime Computers",
       type: "website",
       locale: "en_IN",
     },
@@ -79,7 +79,7 @@ export default function RootLayout({
           <a
             href={whatsappUrl()}
             className="floating-chat"
-            aria-label="Chat with Yogesh Computers on WhatsApp"
+            aria-label="Chat with Prime Computers on WhatsApp"
             target="_blank"
             rel="noopener noreferrer"
           >

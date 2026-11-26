@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = {
   ...pageMeta(
     "Your Wishlist",
-    "Your personal shortlist of sample computers and accessories at Yogesh Computers.",
+    "Your personal shortlist of sample computers and accessories at Prime Computers.",
     "/wishlist",
   ),
   robots: { index: false, follow: true },

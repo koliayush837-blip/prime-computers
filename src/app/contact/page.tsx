@@ -6,7 +6,7 @@ import { store, whatsappUrl } from "@/data/store";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "Contact Us",
-  "Visit Yogesh Computers at Shop 119, Global Business Hub, Kharadi, Pune. Call 091194 44666, chat on WhatsApp or leave a product enquiry.",
+  "Visit Prime Computers at Shop 119, Global Business Hub, Kharadi, Pune. Call 091194 44666, chat on WhatsApp or leave a product enquiry.",
   "/contact",
 );
 export default function ContactPage() {
@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageHeading
         eyebrow="LET’S TALK COMPUTERS"
         title="Contact Us"
-        description="A product question, a specific configuration or a store visit. Get in touch with Yogesh Computers, Kharadi."
+        description="A product question, a specific configuration or a store visit. Get in touch with Prime Computers, Kharadi."
       />
       <section className="section">
         <div className="container contact-layout">
@@ -31,7 +31,7 @@ export default function ContactPage() {
                 <Phone size={19} />
               </span>
               <div>
-                <h3>Call Yogesh Computers</h3>
+                <h3>Call Prime Computers</h3>
                 <a
                   className="phone-link"
                   href={`tel:${store.phoneInternational}`}

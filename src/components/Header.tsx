@@ -94,7 +94,7 @@ function ProductSearch({ close }: { close: () => void }) {
             <a
               className="text-link"
               href={whatsappUrl(
-                `Hello Yogesh Computers, I am looking for ${query}. Could you share some options?`,
+                `Hello Prime Computers, I am looking for ${query}. Could you share some options?`,
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -286,7 +286,7 @@ export default function Header() {
       {search && <ProductSearch close={() => setSearch(false)} />}
       {mobile && (
         <Dialog
-          title="Explore Yogesh Computers"
+          title="Explore Prime Computers"
           onClose={() => setMobile(false)}
           className="mobile-dialog"
         >
