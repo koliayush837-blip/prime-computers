@@ -79,7 +79,7 @@ export async function POST(request: Request) {
       })
       .returning({ id: enquiries.id });
     return Response.json(
-      { saved: true, reference: `PC-${String(entry.id).padStart(5, "0")}` },
+      { saved: true, reference: `YC-${String(entry.id).padStart(5, "0")}` },
       { status: 201, headers: { "Cache-Control": "no-store" } },
     );
   } catch {

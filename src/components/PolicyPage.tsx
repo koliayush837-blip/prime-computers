@@ -39,7 +39,7 @@ export function PolicyPage({
               </section>
             ))}
             <Link className="text-link" href="/contact">
-              Contact Prime Computers
+              Contact Yogesh Computers
               <ArrowRight size={15} />
             </Link>
           </div>

@@ -1,6 +1,7 @@
 // Owner-editable business information. Ratings are a supplied reference, not a live feed.
 export const store = {
-  name: "PRIME COMPUTERS",
+  name: "YOGESH COMPUTERS",
+  tagline: "Smart Tech. Trusted Service.",
   location: "Kharadi, Pune",
   phone: "091194 44666",
   phoneInternational: "+919119444666",
@@ -13,11 +14,11 @@ export const store = {
   referenceReviews: 380,
   refurbishedFrom: 5999,
   description:
-    "Your local computer store in Kharadi, Pune. Explore laptops, desktops, accessories and computer-related services.",
+    "Smart Tech. Trusted Service. Your local computer store in Kharadi, Pune — explore laptops, desktops, accessories and computer services.",
   maps:
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent(
-      "Prime Computers, Shop 119, Global Business Hub, Kharadi, Pune, Maharashtra",
+      "Yogesh Computers, Shop 119, Global Business Hub, Kharadi, Pune, Maharashtra",
     ),
 };
 export const currency = (value: number) =>
@@ -27,11 +28,11 @@ export const currency = (value: number) =>
     maximumFractionDigits: 0,
   }).format(value);
 export const whatsappUrl = (
-  message = "Hello Prime Computers, I would like to know more about your products.",
+  message = "Hello Yogesh Computers, I would like to know more about your products.",
 ) => `https://wa.me/${store.whatsapp}?text=${encodeURIComponent(message)}`;
 export const serviceEnquiry = (name: string) =>
   whatsappUrl(
-    `Hello Prime Computers, I would like to enquire about ${name}. Please share the available options.`,
+    `Hello Yogesh Computers, I would like to enquire about ${name}. Please share the available options.`,
   );
 export const services = [
   {
@@ -92,7 +93,7 @@ export const faqs = [
   {
     question: "Do you sell refurbished laptops?",
     answer:
-      "Yes. Prime Computers offers refurbished laptops, with a reference starting price of ₹5,999. Current pricing, condition and availability should be confirmed directly with the store.",
+      "Yes. Yogesh Computers offers refurbished laptops, with a reference starting price of ₹5,999. Current pricing, condition and availability should be confirmed directly with the store.",
   },
   {
     question: "How can I check laptop specifications?",
@@ -104,7 +105,7 @@ export const faqs = [
     answer:
       "Yes. Choose Enquire on WhatsApp on a product page. A chat opens with the model name and product link already included. Review the message and send it when you are ready.",
   },
-  { question: "Where is Prime Computers located?", answer: store.address },
+  { question: "Where is Yogesh Computers located?", answer: store.address },
   {
     question: "How can I contact the store?",
     answer: `Call ${store.phone}, use the WhatsApp link, or leave a message through the Contact Us form. Please confirm opening hours before planning a visit.`,

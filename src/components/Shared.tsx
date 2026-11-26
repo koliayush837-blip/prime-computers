@@ -50,25 +50,18 @@ export function WhatsAppIcon({
 }
 export function Logo() {
   return (
-    <Link className="brand" href="/" aria-label="Prime Computers home">
-      <svg
+    <Link className="brand" href="/" aria-label="Yogesh Computers home">
+      <img
         className="brand-mark"
+        src="/images/yogesh-logo-mark.webp"
         width="46"
-        height="47"
-        viewBox="0 0 46 47"
-        fill="none"
-        aria-hidden="true"
-      >
-        <path
-          d="M10 3h24l11 10-5 16-10 6H18l-4 10H2l8-24h17l5-3 1-4H7z"
-          fill="#1769D2"
-        />
-        <path d="m10 21 10-7H7L4 21z" fill="#72A9EB" />
-        <path d="m18 35 4-10h12l-5 10z" fill="#0D4FA5" />
-      </svg>
+        height="46"
+        alt="Yogesh Computers YC logo"
+      />
       <span className="brand-words">
-        <strong>PRIME</strong>
+        <strong>YOGESH</strong>
         <span>COMPUTERS</span>
+        <small className="brand-tagline">Smart Tech. Trusted Service.</small>
       </span>
     </Link>
   );
@@ -304,7 +297,7 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>
-            © {new Date().getFullYear()} Prime Computers. All rights reserved.
+            © {new Date().getFullYear()} Yogesh Computers. All rights reserved.
           </span>
           <div>
             <Link href="/privacy">Privacy Policy</Link>

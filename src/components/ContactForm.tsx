@@ -100,7 +100,7 @@ export default function ContactForm({
         <a
           className="btn btn-primary"
           href={whatsappUrl(
-            `Hello Prime Computers, I have saved an enquiry with reference ${reference} and would like to discuss it.`,
+            `Hello Yogesh Computers, I have saved an enquiry with reference ${reference} and would like to discuss it.`,
           )}
           target="_blank"
           rel="noopener noreferrer"

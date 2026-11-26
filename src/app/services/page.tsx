@@ -10,7 +10,7 @@ import { services, serviceEnquiry } from "@/data/store";
 import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta(
   "Computer Services",
-  "Discuss laptop and desktop repairs, RAM and SSD upgrades, operating system installation and accessories with Prime Computers. Service options require store confirmation.",
+  "Discuss laptop and desktop repairs, RAM and SSD upgrades, operating system installation and accessories with Yogesh Computers. Service options require store confirmation.",
   "/services",
 );
 export default function ServicesPage() {

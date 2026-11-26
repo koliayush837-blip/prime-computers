@@ -25,14 +25,14 @@ export function pageMeta(
     description,
     alternates: { canonical: path },
     openGraph: {
-      title: `${title} | Prime Computers`,
+      title: `${title} | Yogesh Computers`,
       description,
       url: path,
-      siteName: "Prime Computers",
+      siteName: "Yogesh Computers",
       type: "website",
       locale: "en_IN",
       images: [
-        { url: image, alt: "Prime Computers illustrative product showcase" },
+        { url: image, alt: "Yogesh Computers illustrative product showcase" },
       ],
     },
   };

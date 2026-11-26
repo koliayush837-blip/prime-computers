@@ -23,7 +23,7 @@ export function ProductWhatsApp({
   const { origin } = useStore();
   const name = productName(product);
   const link = whatsappUrl(
-    `Hello Prime Computers, I am interested in ${name}. Please share availability and more details.\n${origin}/products/${product.slug}`,
+    `Hello Yogesh Computers, I am interested in ${name}. Please share availability and more details.\n${origin}/products/${product.slug}`,
   );
   return (
     <a

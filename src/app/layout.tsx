@@ -16,14 +16,14 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(await siteOrigin()),
     title: {
-      default: "Prime Computers | Your Computer Store in Kharadi, Pune",
-      template: "%s | Prime Computers",
+      default: "Yogesh Computers | Smart Tech. Trusted Service. — Kharadi, Pune",
+      template: "%s | Yogesh Computers",
     },
     description: store.description,
-    applicationName: "Prime Computers",
-    icons: { icon: "/brand-icon.svg" },
+    applicationName: "Yogesh Computers",
+    icons: { icon: "/brand-icon.png" },
     openGraph: {
-      siteName: "Prime Computers",
+      siteName: "Yogesh Computers",
       type: "website",
       locale: "en_IN",
     },
@@ -79,7 +79,7 @@ export default async function RootLayout({
           <a
             href={whatsappUrl()}
             className="floating-chat"
-            aria-label="Chat with Prime Computers on WhatsApp"
+            aria-label="Chat with Yogesh Computers on WhatsApp"
             target="_blank"
             rel="noopener noreferrer"
           >

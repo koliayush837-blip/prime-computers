@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: Props) {
   if (!product) return {};
   return pageMeta(
     `${productName(product)} — Sample Configuration`,
-    `Explore the illustrative ${productName(product)} configuration. Compare specifications and enquire with Prime Computers in Kharadi, Pune.`,
+    `Explore the illustrative ${productName(product)} configuration. Compare specifications and enquire with Yogesh Computers in Kharadi, Pune.`,
     `/products/${slug}`,
     product.image,
   );
